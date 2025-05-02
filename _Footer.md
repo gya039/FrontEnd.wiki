@@ -1,6 +1,6 @@
 > ## **How to Install & Run **
 > > * git clone https://github.com/gya039/FrontEnd.git
-> > * cd ezchef 
+> > * cd FrontEnd ( had it as ezchef but you said not to change my repo after sbumission)
 > > * npm install
 > > * ionic serve
 
